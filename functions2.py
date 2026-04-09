@@ -36,5 +36,5 @@ def add(set1, set2):
 
 add(30, 60)
 
-def 
+# Dynamic functions are functions with parameters and they except arguments.
 
